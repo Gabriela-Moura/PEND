@@ -86,7 +86,7 @@ Identificação das seções
 
 As seções possuem títulos e atributos aria-labelledby, facilitando a identificação de cada parte da página pelos leitores de tela.
 
-Cores acompanhadas de texto
+---------------------------------------- Cores acompanhadas de texto --------------------------------------------------------
 
 As cores verde e vermelho são utilizadas como recurso visual, mas não são a única forma de transmitir a informação.
 
@@ -95,11 +95,11 @@ Cada cor possui uma descrição textual:
 - Verde: materiais recicláveis.
 - Vermelho: materiais que não devem ser descartados na coleta seletiva comum.
 
-Foco do teclado
+--------------------------------------------- Foco do teclado ----------------------------------------------------------------
 
 Os elementos recebem um destaque visual quando são selecionados pelo teclado.
 
-Texto legível
+-------------------------------------------- Texto legível --------------------------------------------------------------------
 
 Foi evitado o uso de fontes muito pequenas e de baixo contraste, garantindo uma leitura mais confortável.
 
